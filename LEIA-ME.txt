@@ -1,0 +1,41 @@
+TORRE DO RELOGIO ONLINE - COMO COLOCAR NO AR (igual ao jogo de cacheta)
+
+ARQUIVOS (3 coisas):
+  server.js        -> o servidor das salas
+  package.json     -> lista o que o servidor precisa
+  public/index.html -> o jogo (a pasta "public" precisa existir com o index.html dentro)
+
+PASSO 1 - GITHUB
+  1. Entre no github.com e clique em "New repository".
+  2. Nome: torre-do-relogio  (pode ser publico). Clique em "Create repository".
+  3. Clique em "uploading an existing file".
+  4. Arraste para la os arquivos server.js e package.json
+     e a PASTA "public" (com o index.html dentro).
+     Dica: se o GitHub nao aceitar a pasta, clique em "Add file > Create new file",
+     digite  public/index.html  no nome, e cole o conteudo do index.html.
+  5. Clique em "Commit changes".
+
+PASSO 2 - RENDER
+  1. Entre no render.com > New + > Web Service > escolha o repositorio torre-do-relogio.
+  2. Build Command:  npm install
+     Start Command:  npm start
+     Plano: Free
+  3. Clique em "Create Web Service" e espere ficar "Live".
+  4. O Render mostra o link do jogo (algo como torre-do-relogio.onrender.com).
+
+COMO JOGAR COM AMIGOS
+  1. Todos abrem o MESMO link.
+  2. Um amigo toca em "Jogar online com amigos", escreve o nome e toca em "Criar sala".
+     Aparece um CODIGO de 4 letras. Ele passa o codigo para os outros.
+  3. Os outros escrevem o nome, digitam o codigo e tocam em "Entrar".
+  4. Cada um toca num personagem (pode repetir). O NOME de cada amigo aparece no lugar do nome do personagem.
+  5. O dono da sala toca em "Comecar jogo". Se faltar gente (menos de 5), robos completam a sala.
+  6. As rodadas seguem sozinhas. Quem fizer 5 trofeus e o campeao.
+
+OBSERVACOES
+  - Maximo de 10 jogadores por sala. Pode repetir personagem (os nomes dos amigos aparecem em cima de cada boneco).
+  - Se tiver menos de 5 jogadores, robos completam a sala.
+  - No plano Free do Render o servidor "dorme" depois de um tempo parado;
+    na primeira vez pode demorar uns 50 segundos para abrir.
+  - O dono da sala (quem criou) roda o jogo: se ele sair, a sala fecha.
+    Quem tiver a melhor internet deve criar a sala.
