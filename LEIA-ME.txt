@@ -39,3 +39,11 @@ OBSERVACOES
     na primeira vez pode demorar uns 50 segundos para abrir.
   - O dono da sala (quem criou) roda o jogo: se ele sair, a sala fecha.
     Quem tiver a melhor internet deve criar a sala.
+
+SE ESTIVER COM LAG (ATRASO)
+  - No canto de baixo da tela aparece o "ping" (ex: 80 ms). Ate uns 100 ms e bom.
+  - Quando o ping fica alto, o servidor do Render esta longe. Ao criar o Web Service,
+    escolha a regiao mais perto do Brasil: "Virginia (US East)" ou "Ohio (US East)".
+    (A regiao nao muda depois de criado: seria preciso criar outro Web Service.)
+  - Quem cria a sala roda o jogo para todos: use o celular/computador mais forte
+    e a melhor internet. Feche outros aplicativos nele.

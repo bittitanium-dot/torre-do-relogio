@@ -36,7 +36,9 @@ wss.on('connection', ws => {
   let r = null;
   ws.on('message', raw => {
     let m; try { m = JSON.parse(raw); } catch (e) { return; }
-    if (m.t === 'create') {
+    if (m.t === 'ping') {
+      tx(ws, { t: 'pong', ts: m.ts });
+    } else if (m.t === 'create') {
       const c = novoCodigo();
       r = rooms[c] = { c, h: ws, m: new Map(), n: 0, on: false };
       r.m.set(ws, { id: r.n++, n: limpa(m.name), c: -1, g: -1 });
